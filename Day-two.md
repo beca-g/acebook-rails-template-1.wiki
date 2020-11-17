@@ -2,7 +2,8 @@
 
 ### Goals & to do:
 * [x] Daily stand up, points to cover - daily task, roles and check in  
-* [x] Initial set up with Travis & Heroku.  
+* [x] Initial set up with Travis & Heroku  
+* [x] Work on 1st user story - A user can view posts to see if they want to join DB
 * [x] Daily retro with goals laid out for tomorrow.
 
 Helpful resources:
