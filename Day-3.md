@@ -18,6 +18,7 @@ Useful resources:
 - [Ruby rails forms]( https://api.rubyonrails.org/v6.0.3.4/classes/ActionView/Helpers/FormBuilder.html#method-i-password_field)  
 - [Devise](https://github.com/heartcombo/devise#starting-with-rails)
 - [Devise walkthrough](https://www.youtube.com/watch?v=jd1gOhpETIA)
+- [Deploying a heroku application](https://devcenter.heroku.com/articles/getting-started-with-rails6#deploy-your-application-to-heroku)
  
 
  
