@@ -1,12 +1,12 @@
 # Day 3 - 18th Nov
 
 ### Goals & to do:
-* [x] Daily stand up  
-* [ ] Add code climate to project  
+* [x] Daily stand up   
 * [x] Complete 1st user story
 * [x] Start user sign up & in authentication with Devise
 * [x] Completed Heroku setup
 * [x] Daily retro with goals laid out for tomorrow.  
+* [ ] Add code climate to project  
 
 
 Notes for the day:
