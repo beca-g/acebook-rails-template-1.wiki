@@ -1,9 +1,9 @@
 # Day 4 - 19th Nov
 
 ### Goals & to do:
-* [ ] Daily stand up  
-* [ ] First sprint demo with Eóin 
-* [ ] Update user stories  
+* [x] Daily stand up  
+* [x] First sprint demo with Eóin 
+* [x] Update user stories  
 * [ ] Possibly design the next stories on a wireframe and think about design layout  
 * [ ] Work in pairs on next user stories 
      - Users can update and delete their own posts 
