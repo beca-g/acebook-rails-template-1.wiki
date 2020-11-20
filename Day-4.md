@@ -8,7 +8,7 @@
 * [ ] Possibly design the next stories on a wireframe and think about design layout  
 * [ ] Work in pairs on next user stories 
      * [ ] Users can update and delete their own posts 
-     * [ ] Posts show the date and time that they were posted and who posted them
+     * [x] Posts show the date and time that they were posted and who posted them 
 * [x] Daily retro with goals laid out for tomorrow.  
 
 Useful resources:
