@@ -3,6 +3,7 @@
 ### Goals & to do:
 * [x] Daily stand up  
 * [x] Code run through 
+* [x] Add tests to test that users are being added to the DB - improve test coverage
 * [ ] Users can only post if they are logged in feature
 * [ ] Posts show the date they were posted, and who posted
 * [ ] Users can update their posts
