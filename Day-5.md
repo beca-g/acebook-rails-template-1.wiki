@@ -10,3 +10,4 @@
 * [ ] Daily retro with goals laid out for tomorrow.  
 
 Useful resources:
+- [Capybara cheatsheet](https://cheatography.com/corey/cheat-sheets/capybara-with-rspec/)
