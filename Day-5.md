@@ -12,3 +12,5 @@
 
 Useful resources:
 - [Capybara cheatsheet](https://cheatography.com/corey/cheat-sheets/capybara-with-rspec/)
+- [Timecop gem](https://github.com/travisjeffery/timecop)
+
