@@ -12,3 +12,4 @@
 * [x] Daily retro with goals laid out for tomorrow.  
 
 Useful resources:
+- [Active Record Associations](https://guides.rubyonrails.org/association_basics.html)
