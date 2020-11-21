@@ -8,5 +8,5 @@
 * [x] Daily retro with goals laid out for tomorrow.  
 
 Useful Resources:
-- [Rails response cycle] https://www.codecademy.com/articles/request-response-cycle-dynamic
+- [Rails response cycle](https://www.codecademy.com/articles/request-response-cycle-dynamic)
  
