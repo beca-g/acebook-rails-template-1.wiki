@@ -2,11 +2,11 @@
 
 
 ### Goals & to do:
-* [x] Daily stand up  
-* [x] 1
-* [x] 2
-* [x] 3
-* [x] Daily retro with goals laid out for tomorrow. 
+* [ ] Daily stand up  
+* [ ] 1  
+* [ ] 2  
+* [ ] 3 
+* [ ] Daily retro with goals laid out for tomorrow. 
 
 Still to do to the back end:
 * [ ] Users can update their posts
