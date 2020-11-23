@@ -1,5 +1,7 @@
 # Day 6 - 23th Nov
 
+Week 2 kick off, thrown into react
+
 ### Goals & to do:
 * [x] Daily stand up  
 * [x] Code run through - try to fix bugs
